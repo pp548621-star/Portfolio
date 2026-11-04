@@ -20,7 +20,7 @@ export const personalInfo = {
   // twitter: "https://twitter.com/alexdev",
   location: "Gujarat, India",
   available: true,
-  resume: "https://drive.google.com/file/d/1v7xdvVMvo8kpknFIvVYXjhb7E3YpZsCW/view?usp=sharing",
+  resume: "https://drive.google.com/file/d/10ir0nECMGszTYMm4UEG-_fF3tjp8zwQC/view?usp=sharing",
 };
 
 // ─── SKILLS ────────────────────────────────────────────────────
@@ -105,6 +105,18 @@ export const projects = [
     live: "https://tic-tac-toe-eight-wheat-25.vercel.app/",
     youtube: "https://youtube.com/watch?v=demo4",
     category: ["HTML", "CSS", "NextJs"]
+  },
+  {
+    id: 5,
+    title: "StudyPlanner",
+    description: "A smart study planner web application that helps students organize tasks, manage subjects, track study progress, and achieve their academic goals.",
+    image: "/proj5.png",
+    tech: ["React", "Next.js", "JavaScript", "CSS"],
+    features: ["Personalized Dashboard", "Task Management", "Subject Management", "Study Calendar", "Pomodoro Timer", "Goal Tracking", "Study Progress Analytics", "User Profile Management"],
+    github: "https://github.com/pp548621-star/study-planner-",
+    live: "https://study-planner-gamma-wine.vercel.app/",
+    // youtube: "",
+    category: ["React", "Next.js", "Web Development"]
   }
 ];
 

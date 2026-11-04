@@ -1,8 +1,9 @@
 import { motion } from 'framer-motion';
 import { FiFileText, FiDownload } from 'react-icons/fi';
-import { personalInfo } from '../data/portfolioData';
+import { personalInfo, skills } from '../data/portfolioData';
 
 export default function Resume() {
+  const totalSkills = Object.values(skills).flat().length;
   // Helper to convert Drive link to direct download link
   const getDownloadLink = (url) => {
     if (!url) return '#';
@@ -58,9 +59,9 @@ export default function Resume() {
             {/* Quick stats */}
             <div className="grid grid-cols-3 gap-4 mb-8">
               {[
-                { label: 'Work Experience', value: '1 Internship' },
-                { label: 'Projects', value: '15+' },
-                { label: 'Skills', value: '20+ Tech' },
+                { label: 'Work Experience', value: 'Fresher' },
+                { label: 'Projects', value: '5' },
+                { label: 'Skills', value: `${totalSkills} Tech` },
               ].map(s => (
                 <div
                   key={s.label}
@@ -74,7 +75,7 @@ export default function Resume() {
 
             {/* Sections preview */}
             <div className="grid grid-cols-2 md:grid-cols-4 gap-3 mb-8">
-              {['Education', 'Experience', 'Projects', 'Skills', 'Certificates', 'Open Source', 'Achievements', 'Contact'].map(item => (
+              {['Education', 'Hackathons', 'Projects', 'Skills', 'Certificates', 'Open Source', 'Achievements', 'Contact'].map(item => (
                 <div
                   key={item}
                   className="flex items-center gap-2 p-2.5 rounded-lg bg-gray-50 dark:bg-dark-200 text-left"
