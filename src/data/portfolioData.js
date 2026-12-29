@@ -17,10 +17,9 @@ export const personalInfo = {
   github: "https://github.com/pp548621-star",
   linkedin: "https://www.linkedin.com/in/pavan-patel-0864ba354/",
   leetcode: "https://leetcode.com/u/Pavan_1412/",
-  // twitter: "https://twitter.com/alexdev",
   location: "Gujarat, India",
   available: true,
-  resume: "https://drive.google.com/file/d/10ir0nECMGszTYMm4UEG-_fF3tjp8zwQC/view?usp=sharing",
+  resume: "https://drive.google.com/file/d/1LpeOFxBIYPlodtlvcfIL3LzwW2y_vmPz/view?usp=sharing",
 };
 
 // ─── SKILLS ────────────────────────────────────────────────────
